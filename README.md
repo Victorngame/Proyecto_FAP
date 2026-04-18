@@ -232,8 +232,3 @@ Se recomienda ejecutar primero:
 
 De esta forma, primero se entiende el caso base de mezcla gaussiana simple y después se analiza el caso estructurado tipo imagen.
 
----
-
-## 10. Autoría del README
-
-Este README fue redactado para documentar el propósito, flujo, configuración y métricas de los notebooks utilizados en la réplica experimental del proyecto.
